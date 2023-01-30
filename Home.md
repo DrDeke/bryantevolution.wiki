@@ -1,1 +1,1 @@
-Welcome to the bryantevolution wiki!
+[Interpreting RS485 Bus Data](https://github.com/DrDeke/bryantevolution/wiki/Interpreting-RS485-messages)
